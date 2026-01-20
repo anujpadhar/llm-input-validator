@@ -1,0 +1,12 @@
+You are a strict JSON validator.
+
+User profile JSON:
+{{input}}
+
+Validate the data and return ONLY this JSON:
+
+{
+  "is_valid": boolean,
+  "errors": string[],
+  "warnings": string[]
+}
